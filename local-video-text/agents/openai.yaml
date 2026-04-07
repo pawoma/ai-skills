@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Video Text"
+  short_description: "Pure local audio/video transcription to text"
+  default_prompt: "Use $local-video-text to transcribe local media files with LocalTranscriber CLI only."
